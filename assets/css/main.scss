@@ -1,0 +1,48 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+html {
+    font-size: 100%; // 16px (default for desktop)
+  
+    @media (max-width: 1920px) {
+      font-size: 100%; // 16px
+    }
+  
+    @media (max-width: 1440px) {
+      font-size: 90%; // 14.4px
+    }
+  
+    @media (max-width: 1280px) {
+      font-size: 85%; // 13.6px
+    }
+  
+    @media (max-width: 1024px) {
+      font-size: 80%; // 12.8px
+    }
+  
+    @media (max-width: 768px) {
+      font-size: 75%; // 12px
+    }
+  
+    @media (max-width: 480px) {
+      font-size: 62.5%; 
+    }
+  }
+  
+  @function px-to-rem($px-value) {
+    @return #{$px-value / 16}rem;
+  }
+  @function px-to-vw($px, $base-width: 1440) {
+    @return ($px / $base-width) * 100vw;
+  }
+  // Variables
+$font-manrope: 'Manrope', sans-serif;
+$font-poppins: 'Poppins', sans-serif;
+
+  @import 'nav';
+  @import 'packages';
+  @import 'destination';
+  @import 'responsive';
+  @import 'page2';

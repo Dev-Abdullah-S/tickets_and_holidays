@@ -1,0 +1,144 @@
+@media (max-width: 1199px) {
+    nav {
+        .nav-head{
+            .inqu{
+                display: none;
+            }
+        }
+        .nav-main {
+            .links {
+                display: none;
+            }
+
+            .language {
+               display: none; 
+            }
+             .bars {
+                    display: block;
+                }
+        }
+    }
+    .user-section{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        .users{
+            flex-shrink: 0;
+            width: 300px;
+        }
+        .info-div{
+            display: flex;
+            flex-direction: row;
+            gap: 3vw;
+            .info{
+                h3{
+                    font-size: 8vw;
+                }
+                p{
+                    font-size: 3vw;
+                }
+            }
+        }
+    }
+}
+@media (max-width: 767px) {
+     .packages{
+        padding: 30px 5vw;
+     }
+    .feature-tour{
+        padding: 30px 5vw;
+        text-align: center;
+        .f-tour-txt{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .cards{
+            .card{
+                margin: 12px 0;
+            }
+        }
+    }
+    .travel-with-us{
+       padding: 30px 5vw;
+        .cards{
+            .card{
+                margin: 12px 0;
+            }
+        }
+    }
+    .transaction{
+        flex-grow: 0;
+        .g1{
+            margin: 12px 0;
+        }
+    }
+    .execlusive-holiday{
+        padding-left: 5vw;
+        .txt{
+            display: flex;
+            flex-direction: column;
+        }
+        .slider{
+            .card{
+                flex-shrink: 0 !important;
+                width: 60vw !important;
+            }
+        }
+    }
+    .destinations{
+        padding: 30px 5vw;
+          .card1{
+              .card{
+                 margin: 8px 0;
+              }
+        }
+          .cards2{
+              .card{
+                 margin: 8px 0;
+              }
+        }
+    }
+    .escape-to-des{
+        padding: 30px 5vw;
+    }
+    .about-clients{
+        padding: 30px 5vw;
+        display: flex;
+        flex-direction: column;
+        .client1{
+            width: 100%;
+        }
+        .slide2{
+            width: 100%;
+            .card{
+                width: 300px !important;
+            }
+        }
+    }
+    .faq{
+        padding: 30px 5vw;
+    }
+    footer{
+        padding: 30px 5vw;
+        .footer-part1{
+            display: flex;
+            flex-direction: column !important;
+            gap: 10px;
+             .news-letter{
+                input{
+                    width: 260px;
+                }
+             }
+        }
+    }
+    .footer-last{
+        flex-direction: column;
+    }
+     .footer-links{
+        text-align: center;
+     } 
+     .sunset{
+            padding: 30px 5vw !important;
+     }
+}

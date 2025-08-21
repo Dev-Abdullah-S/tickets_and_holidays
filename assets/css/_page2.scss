@@ -1,0 +1,213 @@
+.sunset {
+    padding: px-to-rem(60) px-to-vw(170);
+
+    .h3 {
+        font-family: Manrope;
+        font-weight: 800;
+        font-size: px-to-rem(48);
+    }
+
+    .box-1 {
+        margin-top: px-to-rem(20);
+
+        .sun-set-img {
+            width: 100%;
+            height: px-to-rem(500);
+            position: relative;
+
+            img {
+                width: 100%;
+                height: 100%;
+                border-radius: 30px;
+            }
+
+            .card-btn-i {
+                position: absolute;
+                top: 20px;
+                width: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                padding: 0 20px;
+
+                a {
+                    background-color: white;
+                    border-radius: 50px;
+                    color: #F09814;
+                    cursor: pointer;
+                    box-shadow: none;
+                    transition: transform 0.3s ease;
+                }
+
+                a:hover {
+                    transform: scale(0.9);
+                }
+
+                div {
+                    width: 20px;
+                    height: 20px;
+                    border-radius: 50%;
+                    background-color: white;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    cursor: pointer;
+                }
+            }
+
+
+        }
+
+        .txt {
+            h2 {
+                font-family: Manrope;
+                font-weight: 700;
+                font-size: px-to-rem(20);
+            }
+
+            .california {
+                h3 {
+                    font-family: Manrope;
+                    font-weight: 800;
+                    font-size: px-to-rem(24);
+                }
+
+                h4 {
+                    font-family: Manrope;
+                    font-weight: 700;
+                    font-size: px-to-rem(20);
+                    margin: 10px 0;
+
+                    span {
+                        font-family: Manrope;
+                        font-weight: 400;
+                        font-size: px-to-rem(20);
+                    }
+                }
+            }
+
+            .packages-iclusion {
+                h3 {
+                    font-family: Manrope;
+                    font-weight: 800;
+                    font-size: 24px;
+                }
+
+                h4 {
+                    margin: 9px 0;
+                    font-family: Manrope;
+                    font-weight: 400;
+                    font-size: px-to-rem(20);
+
+                    span {
+                        color: #F09814;
+                    }
+                }
+            }
+
+            .more-ifo {
+                h3 {
+                    font-family: Manrope;
+                    font-weight: 800;
+                    font-size: px-to-rem(24);
+                }
+
+                h4 {
+                    font-family: Manrope;
+                    font-weight: 400;
+                    font-size: px-to-rem(20);
+                    margin: 8px 0;
+                }
+
+                h5 {
+                    font-family: Manrope;
+                    font-weight: 600;
+                    font-size: px-to-rem(20);
+                    margin: 8px 0;
+                }
+            }
+        }
+    }
+
+    .box-2 {
+        margin-top: px-to-rem(20);
+
+        .card {
+            border-radius: 30px;
+            background-color: black;
+            padding: px-to-rem(42) px-to-vw(32);
+
+            .card-body {
+                h3 {
+                    font-family: Manrope;
+                    font-weight: 800;
+                    font-size: px-to-rem(24);
+                    color: white;
+                }
+
+                h4 {
+                    font-family: Manrope;
+                    font-weight: 500;
+                    font-size: px-to-rem(16);
+                    color: #737373;
+
+                    i {
+                        color: white;
+                    }
+                }
+
+                h5 {
+                    font-family: Manrope;
+                    font-weight: 800;
+                    font-size: px-to-rem(24);
+                    color: white;
+
+                    span {
+                        font-family: Manrope;
+                        font-weight: 500;
+                        font-size: px-to-rem(16);
+                        color: #737373;
+                    }
+                }
+
+                .btns {
+                    a {
+                        box-shadow: none;
+                        font-family: Manrope;
+                        font-weight: 700;
+                        font-size: 14px;
+                        background-color: white;
+                        border-radius: 50px;
+
+                        &:first-child {
+                            background-color: #FFC700;
+                        }
+                    }
+                }
+            }
+        }
+
+        form {
+            margin-top: px-to-rem(25);
+            border-radius: 30px;
+            background-color: #F0F0F0;
+            padding: px-to-rem(32) px-to-vw(32);
+
+            .inquer {
+                a {
+                    font-family: Manrope;
+                    font-weight: 700;
+                    font-size: 16px;
+                    &:first-child{
+                        background-color: #0584E3;
+                    }
+                }
+            }
+            .submit-btn{
+                button{
+                    border-radius: 25px;
+                }
+            }
+        }
+    }
+}

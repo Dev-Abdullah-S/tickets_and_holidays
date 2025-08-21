@@ -1,0 +1,582 @@
+.packages {
+    padding: px-to-rem(123) px-to-vw(170);
+
+    h3 {
+        font-family: Manrope;
+        font-weight: 800;
+        font-size: px-to-rem(52);
+        letter-spacing: 0%;
+        text-align: center;
+        vertical-align: middle;
+        margin-bottom: px-to-rem(68);
+    }
+
+    p {
+        font-family: Manrope;
+        font-weight: 500;
+        font-size: px-to-rem(20);
+        letter-spacing: 0%;
+        text-align: justify;
+
+    }
+
+}
+
+.feature-tour {
+    padding: 0 px-to-vw(170);
+
+    h3 {
+        font-family: Manrope;
+        font-weight: 800;
+        font-size: px-to-rem(52);
+        vertical-align: middle;
+
+    }
+
+    .f-tour-txt {
+        display: flex;
+        justify-content: space-between;
+
+        p {
+            font-family: Manrope;
+            font-weight: 500;
+            font-size: px-to-rem(20);
+            vertical-align: middle;
+
+        }
+
+        .f-tour-btns {
+            display: flex;
+            gap: 8px;
+
+            .dropdown>a {
+                border-radius: 50px;
+                background: #E4E6E8;
+                color: black;
+                border: none;
+                box-shadow: none;
+            }
+
+            .dropdown {
+                position: relative;
+
+                .btn {
+                    box-shadow: none;
+                    transition: transform 0.3s ease;
+                }
+
+                &:hover .btn {
+                    transform: scale(0.95);
+                    color: #CC0000;
+
+                }
+
+                .dropdown-menu {
+                    display: none;
+                    opacity: 0;
+                    transform: translateY(10px);
+                    transition: opacity 0.3s ease, transform 0.3s ease;
+                    position: absolute;
+                    top: 100%;
+                    left: 0;
+                    z-index: 1000;
+                    background-color: white;
+                    border: 1px solid #ddd;
+                    box-shadow: 0 4px 12px black;
+                    border-radius: 8px;
+                }
+
+                &:hover .dropdown-menu {
+                    display: block;
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+
+        }
+    }
+}
+
+.feature-tour {
+    .cards {
+        margin-top: px-to-rem(56);
+
+        .card,
+        img {
+            border-top-right-radius: 32px;
+            border-top-left-radius: 32px;
+        }
+
+        .card {
+            position: relative;
+            border-bottom-left-radius: 30px;
+            border-bottom-right-radius: 30px;
+            transition: box-shadow 0.3s ease, transform 0.3s ease;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+
+            &:hover {
+                box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15); 
+                transform: translateY(-4px); 
+            }
+
+            .card-body {
+                padding: px-to-rem(42) px-to-vw(32) 0 px-to-vw(32);
+                position: relative;
+                background-color: white;
+                top: -25px;
+                border-top-right-radius: 30px;
+                border-top-left-radius: 30px;
+
+                .card-title {
+                    font-family: Manrope;
+                    font-weight: 800;
+                    font-size: px-to-rem(24);
+                    vertical-align: middle;
+
+                }
+
+                .card-text {
+                    font-family: Manrope;
+                    font-weight: 500;
+                    font-size: px-to-rem(16);
+                    vertical-align: middle;
+                    color: #737373;
+                }
+
+                .booking {
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    margin-top: px-to-rem(35);
+
+                    p {
+                        margin: 0;
+                        font-family: Manrope;
+                        font-weight: 800;
+                        font-size: px-to-rem(24);
+                        vertical-align: middle;
+
+                        span {
+                            font-family: Manrope;
+                            font-weight: 500;
+                            font-size: px-to-rem(16);
+                            vertical-align: middle;
+
+                        }
+                    }
+
+                    a {
+                        border-radius: 50px;
+                        background-color: #F2F4F6;
+                        box-shadow: none;
+                        position: relative;
+                        overflow: hidden;
+                        z-index: 1;
+                        color: black;
+                        transition: color 0.3s ease;
+
+                        &::before {
+                            content: '';
+                            position: absolute;
+                            background-color: #CC0000;
+                            width: 0%;
+                            height: 100%;
+                            top: 0;
+                            left: 0;
+                            z-index: -1;
+                            transition: width 0.4s ease;
+                        }
+
+                        &:hover {
+                            color: white; // optional: change text color on hover
+
+                            &::before {
+                                width: 100%;
+                            }
+                        }
+                    }
+
+
+
+                }
+
+                .rating-c {
+                    top: -20px;
+                    right: 22px;
+                    position: absolute;
+                    background-color: white;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    padding: 7px 16px;
+                    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+                    border-radius: 50px;
+                    cursor: pointer;
+
+                    i {
+                        color: #F09814;
+                    }
+
+                    p {
+                        font-family: Manrope;
+                        font-weight: 700;
+                        font-size: 14px;
+                        margin: 0;
+                        padding: 0;
+                        vertical-align: middle;
+
+                        span {
+                            color: #737373;
+                        }
+                    }
+                }
+            }
+
+            .card-btn-i {
+                position: absolute;
+                top: 20px;
+                width: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                padding: 0 20px;
+
+                a {
+                    background-color: white;
+                    border-radius: 50px;
+                    color: #F09814;
+                    cursor: pointer;
+                    box-shadow: none;
+                    transition: transform 0.3s ease;
+                }
+
+                a:hover {
+                    transform: scale(0.9);
+                }
+
+                div {
+                    width: 20px;
+                    height: 20px;
+                    border-radius: 50%;
+                    background-color: white;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    cursor: pointer;
+                }
+            }
+        }
+    }
+
+}
+
+.travel-with-us {
+    padding: px-to-rem(64) px-to-vw(170) px-to-rem(124) px-to-vw(170);
+
+    .txt {
+        text-align: center;
+
+        h3 {
+            font-family: Manrope;
+            font-weight: 800;
+            font-size: px-to-rem(52);
+            vertical-align: middle;
+        }
+
+        p {
+            font-family: Manrope;
+            font-weight: 500;
+            font-size: px-to-rem(20);
+            vertical-align: middle;
+            color: #737373;
+        }
+    }
+
+    .cards {
+        .card {
+            background-color: #E4F9F9;
+            border: none;
+            padding: px-to-rem(35) px-to-vw(30);
+            border-radius: 16px;
+              transition: all 0.3s ease;
+    &:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  }
+
+            .card-img {
+                display: flex;
+                justify-content: center;
+            }
+
+            .img {
+                width: px-to-rem(64);
+                height: px-to-rem(64);
+                border-radius: 16px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                background-color: white;
+                box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+            }
+
+            h3 {
+                font-family: Manrope;
+                font-weight: 700;
+                font-size: px-to-rem(20);
+                text-align: center;
+                vertical-align: middle;
+                margin: 10px 0;
+            }
+
+            p {
+                font-family: Manrope;
+                font-weight: 500;
+                font-size: px-to-rem(14);
+                text-align: center;
+                vertical-align: middle;
+                color: #737373;
+                margin: 0;
+            }
+
+            .btn {
+                justify-content: center;
+
+                button {
+                    padding: 2px;
+                }
+            }
+        }
+    }
+
+    .transaction {
+        margin-top: px-to-rem(65);
+        padding: 0 px-to-vw(100);
+        display: flex;
+        justify-content: space-between;
+
+        div {
+            height: 20px;
+
+            img {
+                width: 100%;
+                height: 100%;
+                 transition: transform 0.3s ease;
+                  &:hover {
+                 transform: scale(1.2); 
+                 cursor: pointer;
+
+  }
+            }
+        }
+
+    }
+}
+
+.execlusive-holiday {
+    overflow-x: hidden;
+    padding: px-to-rem(80) px-to-vw(170) px-to-rem(132) px-to-vw(170);
+    background-color: #FFF0EC;
+    background-image: url(/assets/offersbg.png);
+
+    h3 {
+        font-family: Manrope;
+        font-weight: 800;
+        font-size: px-to-rem(52);
+        vertical-align: middle;
+    }
+
+    .txt {
+        display: flex;
+        justify-content: space-between;
+
+        p {
+            font-family: Manrope;
+            font-weight: 500;
+            font-size: px-to-rem(20);
+            vertical-align: middle;
+            color: #737373;
+        }
+
+        .btns {
+            .btn {
+                border-radius: 50%;
+                background: #E4E6E8;
+            }
+        }
+    }
+
+    .slider {
+        margin-top: px-to-rem(66);
+
+        .swiper-wrapper {
+            display: flex;
+        }
+
+        .card,
+        img {
+            border-top-right-radius: 32px;
+            border-top-left-radius: 32px;
+        }
+
+        .card {
+            position: relative;
+            border-bottom-left-radius: 30px;
+            border-bottom-right-radius: 30px;
+            width: 320px;
+            flex: 0 0 auto;
+             transition: box-shadow 0.3s ease, transform 0.3s ease;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+
+            &:hover {
+                box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15); 
+                transform: translateY(-4px); 
+            }
+
+            .card-body {
+                padding: px-to-rem(42) px-to-vw(32) 0 px-to-vw(32);
+                position: relative;
+                background-color: white;
+                top: -25px;
+                border-top-right-radius: 30px;
+                border-top-left-radius: 30px;
+
+                .card-title {
+                    font-family: Manrope;
+                    font-weight: 800;
+                    font-size: px-to-rem(24);
+                    vertical-align: middle;
+
+                }
+
+                .card-text {
+                    font-family: Manrope;
+                    font-weight: 500;
+                    font-size: px-to-rem(16);
+                    vertical-align: middle;
+                    color: #737373;
+                }
+
+                .booking {
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    margin-top: px-to-rem(35);
+
+                    p {
+                        margin: 0;
+                        font-family: Manrope;
+                        font-weight: 800;
+                        font-size: px-to-rem(24);
+                        vertical-align: middle;
+
+                        span {
+                            font-family: Manrope;
+                            font-weight: 500;
+                            font-size: px-to-rem(16);
+                            vertical-align: middle;
+
+                        }
+                    }
+
+                    
+                    a {
+                        border-radius: 50px;
+                        background-color: #F2F4F6;
+                        box-shadow: none;
+                        position: relative;
+                        overflow: hidden;
+                        z-index: 1;
+                        color: black;
+                        transition: color 0.3s ease;
+
+                        &::before {
+                            content: '';
+                            position: absolute;
+                            background-color: #CC0000;
+                            width: 0%;
+                            height: 100%;
+                            top: 0;
+                            left: 0;
+                            z-index: -1;
+                            transition: width 0.4s ease;
+                        }
+
+                        &:hover {
+                            color: white; // optional: change text color on hover
+
+                            &::before {
+                                width: 100%;
+                            }
+                        }
+                    }
+                }
+
+                .rating-c {
+                    top: -20px;
+                    right: 22px;
+                    position: absolute;
+                    background-color: white;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    padding: 7px 16px;
+                    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+                    border-radius: 50px;
+                    cursor: pointer;
+
+                    i {
+                        color: #F09814;
+                    }
+
+                    p {
+                        font-family: Manrope;
+                        font-weight: 700;
+                        font-size: 14px;
+                        margin: 0;
+                        padding: 0;
+                        vertical-align: middle;
+
+                        span {
+                            color: #737373;
+                        }
+                    }
+                }
+            }
+
+            .card-btn-i {
+                position: absolute;
+                top: 20px;
+                width: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                padding: 0 20px;
+
+                  a {
+                    background-color: white;
+                    border-radius: 50px;
+                    color: #F09814;
+                    cursor: pointer;
+                    box-shadow: none;
+                    transition: transform 0.3s ease;
+                }
+
+                a:hover {
+                    transform: scale(0.9);
+                }
+
+                div {
+                    width: 20px;
+                    height: 20px;
+                    border-radius: 50%;
+                    background-color: white;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    cursor: pointer;
+                }
+            }
+        }
+    }
+}
